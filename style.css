@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Brand Gradient */
+    background: linear-gradient(
+        135deg,
+        #00bf63,
+        #ff751f,
+        #ffde59
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+}
+
+/* Background animation */
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    text-align: center;
+    width: 90%;
+    max-width: 650px;
+    padding: 50px 35px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+}
+
+/* Logo */
+.logo img {
+    width: 200px;
+    height: auto;
+
+    background: white;
+    padding: 18px;
+    border-radius: 50%;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+/* Content */
+.content h1 {
+    font-size: 44px;
+    color: white;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.content h2 {
+    font-size: 22px;
+    color: #ffffff;
+    margin-bottom: 18px;
+    font-weight: 500;
+}
+
+.content p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+/* WhatsApp Chat Button */
+.btn.chat {
+    background: #00bf63;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0, 191, 99, 0.35);
+}
+
+.btn.chat:hover {
+    background: #00a857;
+    transform: translateY(-3px);
+}
+
+/* Catalog Button */
+.btn.catalog {
+    background: #ff751f;
+    color: white;
+    box-shadow: 0 10px 25px rgba(255, 117, 31, 0.35);
+}
+
+.btn.catalog:hover {
+    background: #e86612;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+footer {
+    margin-top: 35px;
+    font-size: 13px;
+    color: white;
+    opacity: 0.9;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .content h1 {
+        font-size: 32px;
+    }
+
+    .content h2 {
+        font-size: 18px;
+    }
+
+    .logo img {
+        width: 110px;
+    }
+}
